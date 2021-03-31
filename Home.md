@@ -42,6 +42,10 @@ emacs -nw .rosinstall
 - git:
     local-name: jsk_control
     uri: https://github.com/jsk-ros-pkg/jsk_control.git
+- git:
+    local-name: choreonoid
+    uri: https://github.com/choreonoid/choreonoid.git
+    version: release-1.7
 ```
 (※jsk_controlがあるのはまだaptリリースされていないため)  
 .rosinstall保存したら  
@@ -65,7 +69,7 @@ export ORBgiopMaxMsgSize=2097152000
 ```
 を書いておいて，ホーム以下で
 ```
-git clone https://github.com/s-nakaoka/choreonoid.git
+git clone https://github.com/choreonoid/choreonoid.git
 cd choreonoid
 git checkout release-1.7
 misc/script/install-requisites-ubuntu-18.04.sh
