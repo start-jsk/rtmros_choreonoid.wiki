@@ -39,10 +39,15 @@ emacs -nw .rosinstall
 # - git:
 #     local-name: trans_system
 #     uri: https://github.com/jsk-ros-pkg/trans_system.git
-- hg:
-    local-name: multisense_ros
-    uri: https://bitbucket.org/crl/multisense_ros
-    version: 3.4.9
+- git:
+    local-name: multisense
+    # This repository depends on multisense_ros 3.4.9. We are using forked repository because 3.4.9 fails building on melodic. If https://github.com/start-jsk/rtmros_hrp2/issues/557 is solved, you will use origin/master repository.
+    uri: https://github.com/Naoki-Hiraoka/multisense_ros.git
+    version: 3.4.9_fixed
+#- git:
+#    local-name: multisense
+#    uri: git@github.com:carnegierobotics/multisense_ros.git
+#    version: 3.4.9
 - git:
     local-name: jsk_control
     uri: https://github.com/jsk-ros-pkg/jsk_control.git
