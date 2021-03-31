@@ -116,5 +116,6 @@ hcf.abc_svc.goPos(1,0,0)
 や
 ```
 roseus `rospack find hrpsys_ros_bridge_tutorials`/euslisp/jaxon_red-interface.l
+jaxon_red-init
 send *ri* :go-pos 1 0 0
 ```
