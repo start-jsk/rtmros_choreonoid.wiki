@@ -1,5 +1,9 @@
 Welcome to the rtmros_choreonoid wiki!
 
+# 新入生向け環境構成例(Ubuntu18.04 2021/04)
+1. 下記の.rosinstallを作る
+1. https://github.com/start-jsk/rtmros_choreonoid#install のSetup workspaceの`wstool merge`コマンド以外を実行する
+
 # 新入生向け環境構成例(Ubuntu18.04 2020/04)
 ROS melodic をaptでインストール  
 http://wiki.ros.org/melodic/Installation/Ubuntu  
@@ -32,9 +36,9 @@ emacs -nw .rosinstall
 - git:
     local-name: rtmros_hrp2
     uri: https://github.com/start-jsk/rtmros_hrp2.git
-- git:
-    local-name: trans_system
-    uri: https://github.com/jsk-ros-pkg/trans_system.git
+# - git:
+#     local-name: trans_system
+#     uri: https://github.com/jsk-ros-pkg/trans_system.git
 - hg:
     local-name: multisense_ros
     uri: https://bitbucket.org/crl/multisense_ros
